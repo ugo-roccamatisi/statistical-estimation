@@ -1,6 +1,6 @@
 # Statistical estimation: EM and kernel density estimation
 
-Two labs from the Introduction to Statistical Estimation course at Centrale Lille: fitting Gaussian mixtures with an EM algorithm written from scratch, then estimating densities without a parametric model, from 1D histograms up to a 64-dimensional generative model of handwritten digits.
+Two labs of the Introduction to Statistical Estimation course at Centrale Lille, worked through as self-study: fitting Gaussian mixtures with an EM algorithm written from scratch, then estimating densities without a parametric model, from 1D histograms up to a 64-dimensional generative model of handwritten digits.
 
 ![2D kernel density estimate of the Old Faithful eruptions](docs/kde-2d.png)
 
@@ -43,7 +43,7 @@ Open each notebook from its own folder and run the cells in order. All outputs a
 
 ## Context
 
-Coursework for the Introduction to Statistical Estimation course, Centrale Lille. The lab statements were provided by the teaching staff; the answers, code and analysis are my own. More on my [portfolio](https://ugo-roccamatisi.github.io).
+Self-study based on the Introduction to Statistical Estimation course material, Centrale Lille. The lab statements come from the course; the answers, code and analysis are my own. More on my [portfolio](https://ugo-roccamatisi.github.io).
 
 ## Gallery
 
