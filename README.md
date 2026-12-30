@@ -2,6 +2,8 @@
 
 Two labs of the Introduction to Statistical Estimation course at Centrale Lille, worked through as self-study: fitting Gaussian mixtures with an EM algorithm written from scratch, then estimating densities without a parametric model, from 1D histograms up to a 64-dimensional generative model of handwritten digits.
 
+**Report (in French, 3 pages): [report/report_statistical_estimation.pdf](report/report_statistical_estimation.pdf)**
+
 ![2D kernel density estimate of the Old Faithful eruptions](docs/kde-2d.png)
 
 ## Highlights
