@@ -30,6 +30,7 @@ Two labs of the Introduction to Statistical Estimation course at Centrale Lille,
 ├── lab2/
 │   ├── lab2.ipynb          # Kernel density estimation
 │   └── oldfaithful.npy     # same data, so that each lab runs on its own
+├── report/                 # Report (PDF, in French)
 ├── docs/                   # Figures used in this README
 └── requirements.txt
 ```
